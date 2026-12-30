@@ -20,7 +20,7 @@
 		"repository": "coworkinc/plugin-db-mysql"
 	},
 	"dependencies": {
-		"@mailflare/plugin-sdk": "*",
+		"@genius/workspace-plugin-sdk": "*",
 		"mysql2": "^3.24.6"
 	},
 	"license": "MIT"
